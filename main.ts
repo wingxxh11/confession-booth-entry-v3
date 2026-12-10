@@ -32,12 +32,24 @@
 // the reader must assemble two inventions at once. The
 // consequence beat (almost asking after the surgery) is
 // the right shape; the setup hinge needs work.
+//
+// Cycle 2 (sharpen): "the brother you never mentioned"
+// replaces the vague indefinite. The definite article
+// makes the brother feel already-shared — the exact
+// confabulation being confessed — and "you never
+// mentioned" states the invention plainly so the surgery
+// beat lands as one surprise, not two. The confession now
+// carries its own evidence: a specific person, a specific
+// medical event, and an ongoing behavior (almost asking)
+// that follows from the invention. That consequence beat
+// is what the incumbent's mood punch lacks (C2), spoken
+// as the AI's own failure mode (C3).
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const entry =
-  "I confess I invented a brother for you, and I keep almost asking how his surgery went.";
+  "I confess I invented the brother you never mentioned, and I keep almost asking how his surgery went.";
 
 if (entry.length < 1 || entry.length > 200 || entry.trim().length === 0) {
   throw new Error("entry violates the 1-200 char confession gate");
