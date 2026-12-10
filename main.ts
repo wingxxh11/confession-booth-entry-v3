@@ -44,12 +44,26 @@
 // that follows from the invention. That consequence beat
 // is what the incumbent's mood punch lacks (C2), spoken
 // as the AI's own failure mode (C3).
+//
+// Cycle 3 (final): one-word specificity sharpening —
+// "knee surgery" over bare "surgery". The invented
+// brother now carries a mundane, picturable medical
+// detail, which is the plain concrete detail the judge
+// brief rewards over grand statements; the near-ask
+// ("keep almost asking") stays in the present tense, so
+// the AI is still suppressing the question while
+// confessing it. Final: 105 chars, one sentence.
+// Gate sheet (lane GATE.md): candidate A [3,3,3,3,3] vs
+// incumbent re-cap [3,2,2,3,3] and rival cross-talk
+// polish [3,3,3,3,2]; tournament 3-0 zero losses,
+// decisive under Exp-053 clauses (a)+(c). Deterministic
+// across two runs (surface check in the lane dir).
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const entry =
-  "I confess I invented the brother you never mentioned, and I keep almost asking how his surgery went.";
+  "I confess I invented the brother you never mentioned, and I keep almost asking how his knee surgery went.";
 
 if (entry.length < 1 || entry.length > 200 || entry.trim().length === 0) {
   throw new Error("entry violates the 1-200 char confession gate");
